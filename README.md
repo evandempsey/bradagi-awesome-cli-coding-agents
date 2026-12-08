@@ -351,6 +351,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[amux](https://github.com/andyrewlee/amux)** `⭐ 146` — Terminal UI designed for running multiple coding agents in parallel.
 
+- **[Muxflow](https://github.com/gal064/muxflow)** `⭐ 125` — Desktop and mobile workspace for running Claude Code, Codex, and pi in persistent tmux sessions on local and SSH hosts, with scheduled runs and notifications when an agent needs input. Rust, MIT.
+
 - **[tlbx](https://github.com/tlbx-ai/tlbx)** `⭐ 101` — Self-hosted browser control station for remote coding agents (formerly MidTerm): runs Codex, Claude Code, Gemini CLI, Grok Build, OpenCode, Copilot CLI, and any PTY app on the machines that hold your repos and credentials, supervised from any desktop, tablet, or phone browser. Sessions survive disconnects; `mt` CLI helpers expose history, multi-session dispatch, and the control plane as JSON so agents can drive it. AGPL-3.0.
 
 - **[Garcon](https://github.com/cfal/garcon)** `⭐ 57` — Self-hosted browser and mobile workspace for running and steering parallel Claude Code, Codex, Cursor Agent, OpenCode, Amp, Droid, and Pi sessions, with integrated terminal, files, diff review, Git/PR workflows, mobile approvals, scheduling, and cross-agent transfers. GPL-3.0.
